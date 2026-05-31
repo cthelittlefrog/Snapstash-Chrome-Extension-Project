@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    width: 260px;
+    padding: 10px;
+    background: #fff;
+}
+
+h2 {
+    margin: 5px 0 10px;
+}
+
+h3 {
+    margin-top: 15px;
+}
+
+.preview {
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.preview p {
+    margin: 5px 0 0;
+    font-weight: bold;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 14px;
+
+    outline: none;
+
+    /* removes weird native styling underline look */
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+select:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2);
+}
+
+#saveBtn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #4a90e2;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #3b78c2;
+}
+
+li {
+    margin-bottom: 8px;
+    font-size: 13px;
+    overflow: hidden; /* IMPORTANT for float containment */
+}
+
+/* make link + button sit on same line without breaking text */
+.item-link {
+    display: inline;
+    word-break: break-word;
+    text-decoration: none;
+    color: #4a90e2;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.item-link {
+    flex: 1;
+    text-decoration: none;
+    color: #4a90e2;
+    word-break: break-word;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #e74c3c;
+    font-size: 14px;
+
+    /* Override the global button width */
+    width: auto;
+    padding: 0;
+}
+
+.delete-btn:hover {
+    color: #c0392b;
+}
+
+li strong {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 4px;
+}

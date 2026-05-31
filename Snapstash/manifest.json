@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Snapstash",
+  "version": "1.1",
+  "description": "Save shopping items from tabs into categorized lists with previews.",
+
+  "permissions": ["tabs", "storage", "activeTab"],
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "icons": {
+    "128": "icons/icon128.png"
+  }
+}

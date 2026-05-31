@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopping List</title>
+    <link rel="stylesheet" href="popup.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<h2>Snapstash</h2>
+
+<!-- LIVE PREVIEW AREA -->
+<div class="preview">
+    <p id="previewTitle">Loading current tab...</p>
+</div>
+
+<select id="category">
+    <option value="">--Choose a category--</option>
+    <option value="Books">Books</option>
+    <option value="Clothes">Clothes</option>
+    <option value="Shoes">Shoes</option>
+    <option value="Electronics">Electronics</option>
+    <option value="Pets">Pets</option>
+    <option value="Health">Health</option>
+</select>
+
+<button id="saveBtn">Save Item</button>
+
+<ul id="list"></ul>
+
+<script src="popup.js"></script>
+</body>
+</html>
